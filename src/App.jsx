@@ -4,6 +4,7 @@ import Navbar from './components/Navbar'
 import Model from './components/Model'
 import Features from './components/Features'
 import Footer from './components/Footer'
+import HowItWorks from './components/HowItWorks'
 
 
 function App() {
@@ -15,6 +16,7 @@ function App() {
     <Highlights />
     <Model/>
     <Features/>
+    <HowItWorks/>
     <Footer/>
    </main>
   )
